@@ -1,0 +1,32 @@
+@font-face {
+    font-family: 'MSMFont';
+    src: url("./font/OpenDyslexic-Regular.otf") format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+h1, h2 {
+    font-family:'MSMFont';
+    letter-spacing: -0.03em;
+}
+
+#topbar {
+    display: flex;
+    flex-direction: row;
+    background-color:rgb(22, 175, 240);
+    height: 15vh;
+    align-items: center;
+    padding: 10px;
+    margin: 0;
+
+    
+    
+}
+
+#logo {
+    width: 12vh;
+    height: 12vh;
+    border-style:hidden;
+    border-radius:10px;
+}
